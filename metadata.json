@@ -1,0 +1,7 @@
+{
+  "name": "FinanceZap - Controle Financeiro via Chat",
+  "description": "Um assistente financeiro inteligente que permite controlar seus gastos e ganhos através de uma interface de chat estilo WhatsApp, processando linguagem natural com Gemini para gerar dashboards detalhados.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
